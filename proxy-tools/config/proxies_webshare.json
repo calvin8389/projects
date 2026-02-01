@@ -1,0 +1,11 @@
+[
+  {
+    "name": "acct_01",
+    "proxy": "http://user:pswd@80.80.80.80:1234"
+  },
+  {
+    "name": "acct_02",
+    "proxy": "http://user1:pswd1@80.80.80.80:1234"
+  }
+]
+
